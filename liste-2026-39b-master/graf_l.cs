@@ -280,7 +280,7 @@ namespace liste_2026_39b
                     for (int cur = i; cur != -1; cur = prethodnik[cur])
                         put.Add(cur);
                     put.Reverse();
-                    sb.AppendLine($"Cvor {i} ({cvor[i]}): dist={dist[i]} | put: {string.Join(" -> ", put)}");
+                    sb.AppendLine($"Cvor {i} ({cvor[i]}): tezina={dist[i]} , put: {string.Join(" - ", put)}");
                 }
             }
             return sb.ToString();

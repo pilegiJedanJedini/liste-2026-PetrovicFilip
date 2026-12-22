@@ -77,7 +77,7 @@ namespace liste_2026_39b
                         {
                             Console.WriteLine("Koji je pocetni cvor?");
                             int poc = Convert.ToInt32(Console.ReadLine());
-                            Console.WriteLine(novi.Dijkstra(poc));
+                            Console.WriteLine(novi.Dajkstra(poc));
                         }
                         break;
 
